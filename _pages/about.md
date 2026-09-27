@@ -441,7 +441,7 @@ redirect_from:
 
 
 ## Publications & Preprints
-<small class="publication-note"><sup>*</sup> equal contribution; <sup>†</sup> corresponding author</small>
+<small class="publication-note"><sup>*</sup> equal contribution; <sup>✉</sup> corresponding author</small>
 <p class="publication-teaser">Stay tuned, more RL for LLMs and Agentic RL works are on the way.</p>
 
 <div class="paper-entry">
@@ -466,7 +466,7 @@ redirect_from:
         <div class="year">2026</div>
     </div>
     <div class="paper-info">
-        <span class="paper-authors">Cheng, X.<sup>*</sup>; Yuan, W.<sup>*</sup>; Mu, Z.; Zhang, Y.; Yang, Y.; Wang, H.; <strong class="author-me">Sun, Z.<sup>†</sup></strong>; Liu, C.<sup>†</sup></span> (2026).
+        <span class="paper-authors">Cheng, X.<sup>*</sup>; Yuan, W.<sup>*</sup>; Mu, Z.; Zhang, Y.; Yang, Y.; Wang, H.; <strong class="author-me">Sun, Z.<sup>✉</sup></strong>; Liu, C.<sup>✉</sup></span> (2026).
         <em><a class="paper-link" href="https://arxiv.org/abs/2605.26282" target="_blank">Scaling World-Model Reinforcement Learning Through Diffusion Policy Optimization</a></em>
         arxiv.
         <span style="margin-left: 8px; font-size: 0.75rem; color: #666;">
@@ -482,7 +482,7 @@ redirect_from:
         <div class="year">2026</div>
     </div>
     <div class="paper-info">
-        <span class="paper-authors">Zhao, Y.<sup>*</sup>; Cheng, X.<sup>*</sup>; Liu, H.<sup>*</sup>; He, B.; Zhang, Xin.; Zhu, H.; Chen, W.; Zeng, L.; <strong class="author-me">Sun, Z.<sup>†</sup></strong></span> (2026).
+        <span class="paper-authors">Zhao, Y.<sup>*</sup>; Cheng, X.<sup>*</sup>; Liu, H.<sup>*</sup>; He, B.; Zhang, Xin.; Zhu, H.; Chen, W.; Zeng, L.; <strong class="author-me">Sun, Z.<sup>✉</sup></strong></span> (2026).
         <em><a class="paper-link" href="https://arxiv.org/abs/2605.05693" target="_blank">Saliency-Aware Regularized Quantization Calibration for Large Language Models</a></em>
         arxiv.
         <span style="margin-left: 8px; font-size: 0.75rem; color: #666;">
@@ -499,7 +499,7 @@ redirect_from:
         <div class="year">2026</div>
     </div>
     <div class="paper-info">
-        <span class="paper-authors">Kiyohara, N.<sup>*</sup>; Zhu, BH.<sup>*</sup>; Hassanin, R.<sup>*</sup>; Chen, WL.; Bhatt, S.; <strong class="author-me">Sun, Z.<sup>†</sup></strong>; Li, YZ.</span> (2026).
+        <span class="paper-authors">Kiyohara, N.<sup>*</sup>; Zhu, BH.<sup>*</sup>; Hassanin, R.<sup>*</sup>; Chen, WL.; Bhatt, S.; <strong class="author-me">Sun, Z.<sup>✉</sup></strong>; Li, YZ.</span> (2026).
         <em><a class="paper-link" href="https://arxiv.org/abs/2605.24330" target="_blank">Interdomain Attention: Beyond Token-Level Key-Value Memory</a></em>
         arxiv.
         <span style="margin-left: 8px; font-size: 0.75rem; color: #666;">
@@ -518,7 +518,7 @@ redirect_from:
         <div class="year">2026</div>
     </div>
     <div class="paper-info">
-        <span class="paper-authors">Cheng, X<sup>*</sup>; Wang, H.<sup>*</sup>; Yuan, W.; Wang, Z.; Chen, Z.; Zeng, L.; <strong class="author-me">Sun, Z.<sup>†</sup></strong></span> (2026).
+        <span class="paper-authors">Cheng, X<sup>*</sup>; Wang, H.<sup>*</sup>; Yuan, W.; Wang, Z.; Chen, Z.; Zeng, L.; <strong class="author-me">Sun, Z.<sup>✉</sup></strong></span> (2026).
         <em><a class="paper-link" href="https://arxiv.org/abs/2604.17919" target="_blank">Fisher Decorator: Refining Flow Policy via A Local Transport Map</a></em>
         In The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS), 2026.
         <span style="margin-left: 8px; font-size: 0.75rem; color: #666;">
@@ -535,7 +535,7 @@ redirect_from:
         <div class="year">2026</div>
     </div>
     <div class="paper-info">
-        <span class="paper-authors">Yang, Y.; Cheng, X.; He, Y.; Li, K.; Yuan W.; <strong class="author-me">Sun, Z.<sup>†</sup></strong></span> (2026).
+        <span class="paper-authors">Yang, Y.; Cheng, X.; He, Y.; Li, K.; Yuan W.; <strong class="author-me">Sun, Z.<sup>✉</sup></strong></span> (2026).
         <em><a class="paper-link" href="https://arxiv.org/abs/2602.02045" target="_blank">Outlier-Robust Diffusion Posterior Sampling for Bayesian Inverse Problems</a></em>
         In The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS), 2026.
         <span style="margin-left: 8px; font-size: 0.75rem; color: #666;">
@@ -552,7 +552,7 @@ redirect_from:
         <div class="year">2026</div>
     </div>
     <div class="paper-info">
-        <span class="paper-authors">Guo, S.<sup>*</sup>; Cheng, X.<sup>*</sup>; <strong class="author-me">Sun, Z.<sup>*</sup><sup>†</sup></strong></span> (2026).
+        <span class="paper-authors">Guo, S.<sup>*</sup>; Cheng, X.<sup>*</sup>; <strong class="author-me">Sun, Z.<sup>*</sup><sup>✉</sup></strong></span> (2026).
         <em><a class="paper-link" href="" target="_blank">Random-Projection Tree Stein Variational Gradient Descent</a></em>
         In The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS), 2026.
         <span style="margin-left: 8px; font-size: 0.75rem; color: #666;">
@@ -589,7 +589,7 @@ redirect_from:
         <div class="year">2026</div>
     </div>
     <div class="paper-info">
-        <span class="paper-authors">Li, K.; Yang, Y.; Chen, X.; He, Y.; <strong class="author-me">Sun, Z.<sup>†</sup></strong></span> (2026).
+        <span class="paper-authors">Li, K.; Yang, Y.; Chen, X.; He, Y.; <strong class="author-me">Sun, Z.<sup>✉</sup></strong></span> (2026).
         <em><a class="paper-link" href="https://openreview.net/forum?id=Ahdsg2nkNH" target="_blank">Multilevel Control Functional.</a></em>
         In International Conference on Learning Representations (ICLR 2026).
         <span style="margin-left: 8px; font-size: 0.75rem; color: #666;">
@@ -607,7 +607,7 @@ redirect_from:
         <div class="year">2026</div>
     </div>
     <div class="paper-info">
-        <span class="paper-authors">Cheng, X.; Yuan, W.; Yang, Y.; Zhang, Y.; Cheng, S.; He, Y.; <strong class="author-me">Sun, Z.<sup>†</sup></strong></span> (2026).
+        <span class="paper-authors">Cheng, X.; Yuan, W.; Yang, Y.; Zhang, Y.; Cheng, S.; He, Y.; <strong class="author-me">Sun, Z.<sup>✉</sup></strong></span> (2026).
         <em><a class="paper-link" href="https://openreview.net/forum?id=Szh0ELyQxL" target="_blank">Information Shapes Koopman Representation.</a></em>
         In International Conference on Learning Representations (ICLR 2026).
         <span style="margin-left: 8px; font-size: 0.75rem; color: #666;">
@@ -663,7 +663,7 @@ redirect_from:
         <div class="year">2023</div>
     </div>
     <div class="paper-info">
-        <span class="paper-authors">Li, K.<sup>*</sup>; <strong class="author-me">Sun, Z.<sup>*</sup><sup>†</sup></strong></span> (2023).
+        <span class="paper-authors">Li, K.<sup>*</sup>; <strong class="author-me">Sun, Z.<sup>*</sup><sup>✉</sup></strong></span> (2023).
         <em><a class="paper-link" href="https://openreview.net/forum?id=8buHq9xP6F" target="_blank">Multilevel Control Functional (Short Version).</a></em>
         In ICML 2023 SPIGM.
     </div>
