@@ -382,47 +382,47 @@ redirect_from:
 }
 </style>
 
-<section class="terminal-home" aria-labelledby="terminal-title">
-    <div class="terminal-bar">
-        <span class="terminal-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-        <span>zhuo@efficient-ml — zsh</span>
-        <span class="terminal-state"><i></i> online</span>
-    </div>
-
-    <div class="terminal-screen">
-        <p class="terminal-command"><span class="terminal-prompt">zhuo@research:~$</span> whoami</p>
-        <h1 id="terminal-title">Zhuo Sun<span class="terminal-caret" aria-hidden="true">_</span></h1>
-        <p class="terminal-output">Tenure-track Assistant Professor @ SUFE<br>Building efficient, reliable, and scalable learning algorithms.</p>
-
-        <p class="terminal-command"><span class="terminal-prompt">zhuo@research:~$</span> cat focus.txt</p>
-        <p class="terminal-output terminal-focus">reinforcement_learning · foundation_models · probabilistic_ml · efficient_inference</p>
-
-        <dl class="terminal-meta">
-            <div><dt>role</dt><dd>Assistant Professor, School of Statistics and Data Science, SUFE</dd></div>
-            <div><dt>visiting_researcher</dt><dd>Imperial College London</dd></div>
-            <div><dt>academic_service</dt><dd>Area Chair / PC across ICML · ICLR · NeurIPS · AISTATS · UAI</dd></div>
-            <div class="terminal-meta-recognition"><dt>recognition</dt><dd>Best Paper · Oral Paper · Spotlight Paper</dd></div>
-        </dl>
-
-        <p class="terminal-command"><span class="terminal-prompt">zhuo@research:~$</span> ls ./profile</p>
-        <nav class="terminal-shortcuts" aria-label="Terminal commands">
-            <button type="button" data-terminal-command="about">about</button>
-            <button type="button" data-terminal-command="research">research</button>
-            <button type="button" data-terminal-command="papers">papers</button>
-            <button type="button" data-terminal-command="news">news</button>
-            <button type="button" data-terminal-command="contact">contact</button>
+<section class="profile-hero" aria-labelledby="profile-title">
+    <div class="profile-hero__copy">
+        <p class="profile-eyebrow">Machine Learning · Probabilistic AI</p>
+        <h1 id="profile-title">Zhuo Sun</h1>
+        <p class="profile-role">Tenure-track Assistant Professor<br><span>School of Statistics and Data Science, SUFE</span></p>
+        <p class="profile-intro">I develop efficient, reliable, and scalable learning algorithms, with a focus on reinforcement learning, foundation models, probabilistic machine learning, and efficient inference.</p>
+        <nav class="profile-links" aria-label="Profile links">
+            <a href="https://scholar.google.com/citations?hl=zh-CN&amp;user=l-latzQAAAAJ&amp;view_op=list_works" target="_blank" rel="noopener">Google Scholar</a>
+            <a href="mailto:zhuosunreid@outlook.com">Email</a>
+            <a href="#publications--preprints">Publications</a>
         </nav>
+    </div>
+    <figure class="profile-portrait">
+        <img src="/images/profile.png" alt="Portrait of Zhuo Sun">
+    </figure>
+</section>
 
-        <div id="terminal-response" class="terminal-response" aria-live="polite">
-            <span class="terminal-muted">Type <strong>help</strong> to list commands.</span>
-        </div>
+<section class="profile-highlights" aria-label="Academic highlights">
+    <div>
+        <span class="highlight-label">Visiting Researcher</span>
+        <strong>Imperial College London</strong>
+    </div>
+    <div>
+        <span class="highlight-label">Academic Service</span>
+        <strong>Area Chair / PC</strong>
+        <span>ICML · ICLR · NeurIPS · AISTATS · UAI</span>
+    </div>
+    <div>
+        <span class="highlight-label">Recognition</span>
+        <strong>Best Paper · Oral · Spotlight</strong>
+    </div>
+</section>
 
-        <form id="terminal-form" class="terminal-form" autocomplete="off">
-            <label class="terminal-sr-only" for="terminal-input">Enter a terminal command</label>
-            <span class="terminal-prompt" aria-hidden="true">zhuo@research:~$</span>
-            <input id="terminal-input" name="command" type="text" spellcheck="false" autocapitalize="none" placeholder="help" aria-describedby="terminal-response">
-            <button type="submit">run</button>
-        </form>
+<section class="about-section" id="about">
+    <h2>About</h2>
+    <p>I received my Ph.D. from University College London, supervised by Prof. François-Xavier Briol and Prof. Jing-Hao Xue. I completed my M.Sc. at the University of Oxford, supervised by Prof. George Deligiannidis and mentored by Prof. Gesine Reinert.</p>
+    <div class="research-interests" aria-label="Research interests">
+        <span>Reinforcement Learning</span>
+        <span>Foundation Models</span>
+        <span>Probabilistic ML</span>
+        <span>Efficient Inference</span>
     </div>
 </section>
 
