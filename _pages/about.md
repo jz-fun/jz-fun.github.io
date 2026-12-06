@@ -417,7 +417,7 @@ redirect_from:
 
 <section class="about-section" id="about">
     <h2>About</h2>
-    <p>I received my Ph.D. from University College London, supervised by Prof. François-Xavier Briol and Prof. Jing-Hao Xue. I completed my M.Sc. at the University of Oxford, supervised by Prof. George Deligiannidis and mentored by Prof. Gesine Reinert.</p>
+    <p>I previously led post-training and quantization at a Huawei research lab. I received my Ph.D. from University College London and my M.Sc. from the University of Oxford.</p>
     <div class="research-interests" aria-label="Research interests">
         <span>Reinforcement Learning</span>
         <span>Foundation Models</span>

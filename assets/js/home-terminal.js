@@ -15,7 +15,7 @@
       output: "available: <strong>about</strong> · <strong>research</strong> · <strong>papers</strong> · <strong>latest</strong> · <strong>news</strong> · <strong>contact</strong> · <strong>clear</strong>"
     },
     about: {
-      output: "Zhuo Sun — tenure-track Assistant Professor at SUFE.<br><strong>Visiting Researcher</strong> at Imperial College London.<br><strong>Area Chair</strong> across major ML venues.<br>Research recognition: <strong>Best Paper · Oral Paper · Spotlight Paper</strong>.<br>Ph.D. UCL — supervised by Prof. François-Xavier Briol and Prof. Jing-Hao Xue.<br>M.Sc. Oxford — supervised by Prof. George Deligiannidis and mentored by Prof. Gesine Reinert."
+      output: "Zhuo Sun — tenure-track Assistant Professor at SUFE.<br><strong>Visiting Researcher</strong> at Imperial College London.<br><strong>Area Chair</strong> across major ML venues.<br>Research recognition: <strong>Best Paper · Oral Paper · Spotlight Paper</strong>.<br>Previously led post-training and quantization at a Huawei research lab.<br>Ph.D. from University College London.<br>M.Sc. from the University of Oxford."
     },
     research: {
       output: "focus: <strong>reinforcement learning · foundation models · probabilistic ML · efficient inference</strong><br>goal: efficient, reliable, and scalable learning algorithms"
