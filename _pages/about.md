@@ -430,6 +430,7 @@ redirect_from:
 <section class="news-section" id="news">
     <h2>News</h2>
     <ul class="news-list">
+        <li><span class="news-date">Dec 2026</span> — <a href="https://mp.weixin.qq.com/s/ou3iAJi5yE9VCv2QyAvlXw">Call for papers on AI safety</a>. I’m honored to join Xiaochun Cao and Zhouchen Lin in organizing this special issue.</li>
         <li><span class="news-date">Oct 2026</span> — Selected as Top Area Chair at NeurIPS 2026!</li>
         <li><span class="news-date">Sep 2026</span> — 3 papers are accepted to NeurIPS 2026!</li>
         <li><span class="news-date">Jun 2026</span> — <em>Interdomain Attention: Beyond Token-Level Key-Value Memory</em> is released on arXiv and selected as a Spotlight Paper at the ICML 2026 Workshop on Foundations of Deep Generative Models.</li>
