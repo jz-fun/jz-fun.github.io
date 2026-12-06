@@ -513,7 +513,7 @@ redirect_from:
         <div class="year">2026</div>
     </div>
     <div class="paper-info">
-        <span class="paper-authors">Cheng, X.<sup>*</sup>; Yuan, W.<sup>*</sup>; Mu, Z.; Zhang, Y.; Yang, Y.; Wang, H.; <strong class="author-me">Sun, Z.<sup>✉</sup></strong>; Liu, C.<sup>✉</sup></span> (2026).
+        <span class="paper-authors">Cheng, X.<sup>*</sup>; Yuan, W.<sup>*</sup>; Mu, Z.; Zhang, Y.; Yang, Y.; Wang, H.; Liu, C.<sup>✉</sup>; <strong class="author-me">Sun, Z.<sup>✉</sup></strong></span> (2026).
         <em><a class="paper-link" href="https://arxiv.org/abs/2605.26282" target="_blank">Scaling World-Model Reinforcement Learning Through Diffusion Policy Optimization</a></em>
         arxiv.
         <span style="margin-left: 8px; font-size: 0.75rem; color: #666;">
