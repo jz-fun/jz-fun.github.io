@@ -451,6 +451,21 @@ redirect_from:
         <div class="year">2026</div>
     </div>
     <div class="paper-info">
+        <span class="paper-authors">Yuan, W.; Wang, H.; Yang, Y.; Tang, X.; <strong class="author-me">Sun, Z.<sup>*</sup><sup>✉</sup></strong>; Cheng, X.</span> (2026).
+        <em><a class="paper-link" href="https://arxiv.org/abs/2612.05579" target="_blank">Agentic Hill Climbing: Test-time Policy Optimization for Robot Learning</a></em>
+        arxiv.
+        <span style="margin-left: 8px; font-size: 0.75rem; color: #666;">
+            <a class="pdf-link" href="https://arxiv.org/pdf/2612.05579" target="_blank">arXiv</a>
+        </span>
+    </div>
+</div>
+
+<div class="paper-entry">
+    <div class="conf-badge venue-preprint">
+        <div class="conf-name">arxiv</div>
+        <div class="year">2026</div>
+    </div>
+    <div class="paper-info">
         <span class="paper-authors">Yuan, C.; Wang, H.; <strong class="author-me">Sun, Z.<sup>✉</sup></strong>; Cheng, X.</span> (2026).
         <em><a class="paper-link" href="https://arxiv.org/abs/2610.08960" target="_blank">Direct Temporal Representation for Offline Visual Control</a></em>
         arxiv.
