@@ -444,7 +444,7 @@ redirect_from:
 
 
 ## Publications & Preprints
-<small class="publication-note"><sup>*</sup> equal contribution; <sup>✉</sup> corresponding author</small>
+<small class="publication-note"><sup>*</sup> equal contribution; <sup>✉</sup> or <sup>†</sup> corresponding author</small>
 <p class="publication-teaser">Stay tuned, more RL for LLMs and Agentic RL works are on the way.</p>
 
 <div class="paper-entry">
@@ -546,7 +546,7 @@ redirect_from:
         <div class="year">2027</div>
     </div>
     <div class="paper-info">
-        <span class="paper-authors">Kiyohara, N.<sup>*</sup>; Zhu, BH.<sup>*</sup>; Hassanin, R.<sup>*</sup>; Chen, WL.; Bhatt, S.; <strong class="author-me">Sun, Z.<sup>✉</sup></strong>; Li, YZ.</span> (2027).
+        <span class="paper-authors">N. Kiyohara<sup>*</sup>; H. B. H. Zhu<sup>*</sup>; R. E. Hassanin<sup>*</sup>; <strong class="author-me">Z. Sun<sup>†</sup></strong>; W. Chen; S. Bhatt; Y. Li.</span> (2027).
         <em><a class="paper-link" href="https://arxiv.org/abs/2605.24330" target="_blank">Interdomain Attention: Beyond Token-Level Key-Value Memory</a></em>
         In International Conference on Learning Representations (ICLR 2027).
         <span style="margin-left: 8px; font-size: 0.75rem; color: #666;">
