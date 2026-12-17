@@ -382,10 +382,48 @@ input:focus-visible {
   content: "· ";
 }
 
-.conf-badge.venue-preprint {
-  color: #6f547f;
-  background: #f6f0f8;
-  border-color: #e8dceb;
+.preprints > img {
+  justify-self: center;
+  width: 4.75rem;
+}
+
+.preprint-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.preprint-list .paper-info {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0.15rem 0.75rem;
+  margin: 0;
+  font-size: 0.78rem;
+  line-height: 1.4;
+  text-wrap: pretty;
+}
+
+.preprint-list .paper-info + .paper-info {
+  margin-top: 0.58rem;
+  padding-top: 0.58rem;
+  border-top: 1px solid var(--line);
+}
+
+.preprint-list .paper-link {
+  justify-self: start;
+  margin: 0;
+  line-height: 1.28;
+}
+
+.preprint-list .paper-authors {
+  grid-column: 1 / -1;
+}
+
+.preprint-list .pdf-link {
+  grid-column: 2;
+  grid-row: 1;
+  align-self: start;
+  margin: 0;
 }
 
 .conference-logo {
@@ -626,6 +664,11 @@ a[title="Visit tracker"] {
 
   .conf-badge {
     margin: 0;
+  }
+
+  .preprints > img {
+    justify-self: start;
+    width: 4rem;
   }
 
   .conference-logo {

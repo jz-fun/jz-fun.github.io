@@ -447,82 +447,36 @@ redirect_from:
 <small class="publication-note"><sup>*</sup> equal contribution; <sup>✉</sup> or <sup>†</sup> corresponding author</small>
 <p class="publication-teaser">Stay tuned, more RL for LLMs and Agentic RL works are on the way.</p>
 
-<div class="paper-entry">
-    <div class="conf-badge venue-preprint">
-        <div class="conf-name">arxiv</div>
-        <div class="year">2026</div>
-    </div>
-    <div class="paper-info">
-        <span class="paper-authors">Yuan, W.; Wang, H.; Yang, Y.; Tang, X.; <strong class="author-me">Sun, Z.<sup>*</sup><sup>✉</sup></strong>; Cheng, X.</span> (2026).
-        <em><a class="paper-link" href="https://arxiv.org/abs/2612.05579" target="_blank">Agentic Hill Climbing: Test-time Policy Optimization for Robot Learning</a></em>
-        arxiv.
-        <span style="margin-left: 8px; font-size: 0.75rem; color: #666;">
-            <a class="pdf-link" href="https://arxiv.org/pdf/2612.05579" target="_blank">arXiv</a>
-        </span>
-    </div>
-</div>
-
-<div class="paper-entry">
-    <div class="conf-badge venue-preprint">
-        <div class="conf-name">arxiv</div>
-        <div class="year">2026</div>
-    </div>
-    <div class="paper-info">
-        <span class="paper-authors">Yuan, C.; Wang, H.; <strong class="author-me">Sun, Z.<sup>✉</sup></strong>; Cheng, X.</span> (2026).
-        <em><a class="paper-link" href="https://arxiv.org/abs/2610.08960" target="_blank">Direct Temporal Representation for Offline Visual Control</a></em>
-        arxiv.
-        <span style="margin-left: 8px; font-size: 0.75rem; color: #666;">
-            <a class="pdf-link" href="https://arxiv.org/pdf/2610.08960" target="_blank">arXiv</a>
-        </span>
-    </div>
-</div>
-
-<div class="paper-entry">
-    <div class="conf-badge venue-preprint">
-        <div class="conf-name">arxiv</div>
-        <div class="year">2026</div>
-    </div>
-    <div class="paper-info">
-        <span class="paper-authors">Zhao, Y.; Cheng, X.; Liu, H.; He, B.; Zhang, X.; Zhu, H. B. H.; Chen, W.; Zeng, L.; <strong class="author-me">Sun, Z.<sup>✉</sup></strong></span> (2026).
-        <em><a class="paper-link" href="https://arxiv.org/abs/2610.11226" target="_blank">When Lower Reconstruction Loss Hurts: Distributionally Robust Refinement for Low-Bit LLM Quantization</a></em>
-        arxiv.
-        <span style="margin-left: 8px; font-size: 0.75rem; color: #666;">
-            <a class="pdf-link" href="https://arxiv.org/pdf/2610.11226" target="_blank">arXiv</a>
-        </span>
-    </div>
-</div>
-
-<div class="paper-entry">
-    <div class="conf-badge venue-preprint">
-        <div class="conf-name">arxiv</div>
-        <div class="year">2026</div>
-    </div>
-    <div class="paper-info">
-        <span class="paper-authors"><strong class="author-me">Sun, Z.</strong>; Li, E.; Zhao, Y.; Cheng, X.; Yuan, W.; Li, K.; Liu, C.; Liu, H.; Zhu, H. B. H.; Zeng, L.</span> (2026+).
-        <em><a class="paper-link" href="https://arxiv.org/abs/2608.09745" target="_blank">SR-OPSD: Self-Referenced On-Policy Self-Distillation</a></em>
-        arxiv.
-        <span style="margin-left: 8px; font-size: 0.75rem; color: #666;">
-            <a class="pdf-link" href="https://arxiv.org/pdf/2608.09745" target="_blank">arXiv</a>
-            <!-- [<a href="https://github.com/username/project" target="_blank">Code</a> -->
-        </span>
-    </div>
-</div>
-
-<div class="paper-entry">
-    <div class="conf-badge venue-preprint">
-        <div class="conf-name">arxiv</div>
-        <div class="year">2026</div>
-    </div>
-    <div class="paper-info">
-        <span class="paper-authors">Zhao, Y.<sup>*</sup>; Cheng, X.<sup>*</sup>; Liu, H.<sup>*</sup>; He, B.; Zhang, Xin.; Zhu, H.; Chen, W.; Zeng, L.; <strong class="author-me">Sun, Z.<sup>✉</sup></strong></span> (2026).
-        <em><a class="paper-link" href="https://arxiv.org/abs/2605.05693" target="_blank">Saliency-Aware Regularized Quantization Calibration for Large Language Models</a></em>
-        arxiv.
-        <span style="margin-left: 8px; font-size: 0.75rem; color: #666;">
-            <a class="pdf-link" href="https://arxiv.org/pdf/2605.05693" target="_blank">arXiv</a>
-            <!-- [<a href="https://github.com/username/project" target="_blank">Code</a> -->
-        </span>
-    </div>
-</div>
+<section class="paper-entry preprints" aria-label="Preprints">
+    <img src="/images/venues/arxiv.svg" alt="arXiv">
+    <ul class="preprint-list">
+        <li class="paper-info">
+            <a class="paper-link" href="https://arxiv.org/abs/2612.05579" target="_blank">Agentic Hill Climbing: Test-time Policy Optimization for Robot Learning</a>
+            <span class="paper-authors">Yuan, W.; Wang, H.; Yang, Y.; Tang, X.; <strong class="author-me">Sun, Z.<sup>*</sup><sup>✉</sup></strong>; Cheng, X.</span>
+            <a class="pdf-link" href="https://arxiv.org/pdf/2612.05579" target="_blank">PDF</a>
+        </li>
+        <li class="paper-info">
+            <a class="paper-link" href="https://arxiv.org/abs/2610.08960" target="_blank">Direct Temporal Representation for Offline Visual Control</a>
+            <span class="paper-authors">Yuan, C.; Wang, H.; <strong class="author-me">Sun, Z.<sup>✉</sup></strong>; Cheng, X.</span>
+            <a class="pdf-link" href="https://arxiv.org/pdf/2610.08960" target="_blank">PDF</a>
+        </li>
+        <li class="paper-info">
+            <a class="paper-link" href="https://arxiv.org/abs/2610.11226" target="_blank">When Lower Reconstruction Loss Hurts: Distributionally Robust Refinement for Low-Bit LLM Quantization</a>
+            <span class="paper-authors">Zhao, Y.; Cheng, X.; Liu, H.; He, B.; Zhang, X.; Zhu, H. B. H.; Chen, W.; Zeng, L.; <strong class="author-me">Sun, Z.<sup>✉</sup></strong></span>
+            <a class="pdf-link" href="https://arxiv.org/pdf/2610.11226" target="_blank">PDF</a>
+        </li>
+        <li class="paper-info">
+            <a class="paper-link" href="https://arxiv.org/abs/2608.09745" target="_blank">SR-OPSD: Self-Referenced On-Policy Self-Distillation</a>
+            <span class="paper-authors"><strong class="author-me">Sun, Z.</strong>; Li, E.; Zhao, Y.; Cheng, X.; Yuan, W.; Li, K.; Liu, C.; Liu, H.; Zhu, H. B. H.; Zeng, L.</span>
+            <a class="pdf-link" href="https://arxiv.org/pdf/2608.09745" target="_blank">PDF</a>
+        </li>
+        <li class="paper-info">
+            <a class="paper-link" href="https://arxiv.org/abs/2605.05693" target="_blank">Saliency-Aware Regularized Quantization Calibration for Large Language Models</a>
+            <span class="paper-authors">Zhao, Y.<sup>*</sup>; Cheng, X.<sup>*</sup>; Liu, H.<sup>*</sup>; He, B.; Zhang, Xin.; Zhu, H.; Chen, W.; Zeng, L.; <strong class="author-me">Sun, Z.<sup>✉</sup></strong></span>
+            <a class="pdf-link" href="https://arxiv.org/pdf/2605.05693" target="_blank">PDF</a>
+        </li>
+    </ul>
+</section>
 
 <div class="paper-entry">
     {% include conf-badge.html conference="ICLR" year="2027" %}
