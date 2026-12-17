@@ -525,10 +525,7 @@ redirect_from:
 </div>
 
 <div class="paper-entry">
-    <div class="conf-badge">
-        <div class="conf-name">ICLR</div>
-        <div class="year">2027</div>
-    </div>
+    {% include conf-badge.html conference="ICLR" year="2027" %}
     <div class="paper-info">
         <span class="paper-authors">Cheng, X.<sup>*</sup>; Yuan, W.<sup>*</sup>; Mu, Z.; Zhang, Y.; Yang, Y.; Wang, H.; Liu, C.<sup>✉</sup>; <strong class="author-me">Sun, Z.<sup>✉</sup></strong></span> (2027).
         <em><a class="paper-link" href="https://arxiv.org/abs/2605.26282" target="_blank">Scaling World-Model Reinforcement Learning Through Diffusion Policy Optimization</a></em>
@@ -541,10 +538,7 @@ redirect_from:
 </div>
 
 <div class="paper-entry">
-    <div class="conf-badge">
-        <div class="conf-name">ICLR</div>
-        <div class="year">2027</div>
-    </div>
+    {% include conf-badge.html conference="ICLR" year="2027" %}
     <div class="paper-info">
         <span class="paper-authors">N. Kiyohara<sup>*</sup>; H. B. H. Zhu<sup>*</sup>; R. E. Hassanin<sup>*</sup>; <strong class="author-me">Z. Sun<sup>†</sup></strong>; W. Chen; S. Bhatt; Y. Li.</span> (2027).
         <em><a class="paper-link" href="https://arxiv.org/abs/2605.24330" target="_blank">Interdomain Attention: Beyond Token-Level Key-Value Memory</a></em>
@@ -560,10 +554,7 @@ redirect_from:
 
 
 <div class="paper-entry">
-    <div class="conf-badge">
-        <div class="conf-name">NeurIPS</div>
-        <div class="year">2026</div>
-    </div>
+    {% include conf-badge.html conference="NeurIPS" year="2026" %}
     <div class="paper-info">
         <span class="paper-authors">Cheng, X<sup>*</sup>; Wang, H.<sup>*</sup>; Yuan, W.; Wang, Z.; Chen, Z.; Zeng, L.; <strong class="author-me">Sun, Z.<sup>✉</sup></strong></span> (2026).
         <em><a class="paper-link" href="https://arxiv.org/abs/2604.17919" target="_blank">Fisher Decorator: Refining Flow Policy via A Local Transport Map</a></em>
@@ -577,10 +568,7 @@ redirect_from:
 
 
 <div class="paper-entry">
-    <div class="conf-badge">
-        <div class="conf-name">NeurIPS</div>
-        <div class="year">2026</div>
-    </div>
+    {% include conf-badge.html conference="NeurIPS" year="2026" %}
     <div class="paper-info">
         <span class="paper-authors">Yang, Y.; Cheng, X.; He, Y.; Li, K.; Yuan W.; <strong class="author-me">Sun, Z.<sup>✉</sup></strong></span> (2026).
         <em><a class="paper-link" href="https://arxiv.org/abs/2602.02045" target="_blank">Outlier-Robust Diffusion Posterior Sampling for Bayesian Inverse Problems</a></em>
@@ -594,10 +582,7 @@ redirect_from:
 
 
 <div class="paper-entry">
-    <div class="conf-badge">
-        <div class="conf-name">NeurIPS</div>
-        <div class="year">2026</div>
-    </div>
+    {% include conf-badge.html conference="NeurIPS" year="2026" %}
     <div class="paper-info">
         <span class="paper-authors">Guo, S.<sup>*</sup>; Cheng, X.<sup>*</sup>; <strong class="author-me">Sun, Z.<sup>*</sup><sup>✉</sup></strong></span> (2026).
         <em><a class="paper-link" href="" target="_blank">Random-Projection Tree Stein Variational Gradient Descent</a></em>
@@ -615,10 +600,7 @@ redirect_from:
 
 
 <div class="paper-entry">
-    <div class="conf-badge">
-        <div class="conf-name">ICML</div>
-        <div class="year">2026</div>
-    </div>
+    {% include conf-badge.html conference="ICML" year="2026" %}
     <div class="paper-info">
         <span class="paper-authors">Cheng, X.<sup>*</sup>; Yuan, W.<sup>*</sup>; Li, B.; Xu, Y.; Yang, Y.; Liang, H.; Peng, B.; Loftin, R.; <strong class="author-me">Sun, Z.</strong>; Hu, Y.</span> (2026).
         <em><a class="paper-link" href="https://icml.cc/virtual/2026/poster/61858" target="_blank">How Does the Lagrangian Guide Safe Reinforcement Learning through Diffusion Models?</a></em>
@@ -631,10 +613,7 @@ redirect_from:
 </div>
 
 <div class="paper-entry">
-    <div class="conf-badge">
-        <div class="conf-name">ICLR</div>
-        <div class="year">2026</div>
-    </div>
+    {% include conf-badge.html conference="ICLR" year="2026" %}
     <div class="paper-info">
         <span class="paper-authors">Li, K.; Yang, Y.; Chen, X.; He, Y.; <strong class="author-me">Sun, Z.<sup>✉</sup></strong></span> (2026).
         <em><a class="paper-link" href="https://openreview.net/forum?id=Ahdsg2nkNH" target="_blank">Multilevel Control Functional.</a></em>
@@ -649,10 +628,7 @@ redirect_from:
 
 
 <div class="paper-entry">
-    <div class="conf-badge">
-        <div class="conf-name">ICLR</div>
-        <div class="year">2026</div>
-    </div>
+    {% include conf-badge.html conference="ICLR" year="2026" %}
     <div class="paper-info">
         <span class="paper-authors">Cheng, X.; Yuan, W.; Yang, Y.; Zhang, Y.; Cheng, S.; He, Y.; <strong class="author-me">Sun, Z.<sup>✉</sup></strong></span> (2026).
         <em><a class="paper-link" href="https://openreview.net/forum?id=Szh0ELyQxL" target="_blank">Information Shapes Koopman Representation.</a></em>
@@ -668,10 +644,7 @@ redirect_from:
 
 
 <div class="paper-entry">
-    <div class="conf-badge">
-        <div class="conf-name">ICLR</div>
-        <div class="year">2026</div>
-    </div>
+    {% include conf-badge.html conference="ICLR" year="2026" %}
     <div class="paper-info">
         <span class="paper-authors">Cheng, X.; Yang, Y.; Jiang, W.; Yuan, C.; <strong class="author-me">Sun, Z.</strong>; Hu, Y.</span> (2026).
         <em><a class="paper-link" href="https://openreview.net/forum?id=SZzpGvBRv5" target="_blank">From Embedding to Control: Representations for Stochastic Multi-Object Systems.</a></em>
@@ -687,10 +660,7 @@ redirect_from:
 
 
 <div class="paper-entry">
-    <div class="conf-badge">
-        <div class="conf-name">UAI</div>
-        <div class="year">2023</div>
-    </div>
+    {% include conf-badge.html conference="UAI" year="2023" %}
     <div class="paper-info">
         <span class="paper-authors"><strong class="author-me">Sun, Z.</strong>; Oates, C. J; Briol, F-X.</span> (2023).
         <em><a class="paper-link" href="https://proceedings.mlr.press/v216/sun23a.html" target="_blank">Meta-learning Control Variates: Variance Reduction with Limited Data.</a></em>
@@ -705,10 +675,7 @@ redirect_from:
 
 
 <div class="paper-entry">
-    <div class="conf-badge venue-workshop">
-        <div class="conf-name">ICML'W</div>
-        <div class="year">2023</div>
-    </div>
+    {% include conf-badge.html conference="ICML" year="2023" workshop=true %}
     <div class="paper-info">
         <span class="paper-authors">Li, K.<sup>*</sup>; <strong class="author-me">Sun, Z.<sup>*</sup><sup>✉</sup></strong></span> (2023).
         <em><a class="paper-link" href="https://openreview.net/forum?id=8buHq9xP6F" target="_blank">Multilevel Control Functional (Short Version).</a></em>
@@ -719,10 +686,7 @@ redirect_from:
 
 
 <div class="paper-entry">
-    <div class="conf-badge">
-        <div class="conf-name">ICML</div>
-        <div class="year">2023</div>
-    </div>
+    {% include conf-badge.html conference="ICML" year="2023" %}
     <div class="paper-info">
         <span class="paper-authors"><strong class="author-me">Sun, Z.</strong>; Barp, A.; Briol, F.-X.</span> (2023).
         <em><a class="paper-link" href="https://proceedings.mlr.press/v202/sun23a.html" target="_blank">Vector-valued Control Variates.</a></em>
@@ -738,14 +702,11 @@ redirect_from:
 
 
 <div class="paper-entry">
-    <div class="conf-badge">
-        <div class="conf-name">AISTATS</div>
-        <div class="year">2021</div>
-    </div>
+    {% include conf-badge.html conference="AISTATS" year="2021" %}
     <div class="paper-info">
         <span class="paper-authors"><strong class="author-me">Sun, Z.</strong>; Wu, J.; Li, X.; Yang, W.; Xue, J-H.</span> (2021).
         <em><a class="paper-link" href="https://proceedings.mlr.press/v130/sun21a.html" target="_blank">Amortized Bayesian Prototype Meta-learning: A new probabilistic meta-learning approach to few-shot image classification.</a></em>
-        In Proceedings of the 24th International Conference on Artificial Intelligence and Statistics(AISTATS 2023).
+        In Proceedings of the 24th International Conference on Artificial Intelligence and Statistics (AISTATS 2021).
         <span style="margin-left: 8px; font-size: 0.75rem; color: #666;">
         </span>
     </div>

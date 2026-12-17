@@ -1,6 +1,4 @@
-{% assign conf = include.conference | downcase %}
-{% if conf contains 'iclr' %}
-    <span class="conf-badge iclr">{{ include.conference }}</span>
-{% elsif conf contains 'neurips' %}
-    <span class="conf-badge neurips">{{ include.conference }}</span>
-{% endif %}
+<div class="conference-logo">
+    <img src="/images/venues/{{ include.conference | downcase }}.png" alt="{{ include.conference }}">
+    <span class="year">{% if include.workshop %}Workshop · {% endif %}{{ include.year }}</span>
+</div>
