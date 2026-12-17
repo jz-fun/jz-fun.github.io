@@ -411,7 +411,7 @@ redirect_from:
     </div>
     <div>
         <span class="highlight-label">Recognition</span>
-        <strong>Best Paper · Oral · Spotlight</strong>
+        <strong>Best&nbsp;Paper&nbsp;x&nbsp;1· Oral&nbsp;x&nbsp;2 · Spotlight&nbsp;x&nbsp;1</strong>
     </div>
 </section>
 
