@@ -444,7 +444,7 @@ redirect_from:
 
 
 ## Publications & Preprints
-<small class="publication-note"><sup>*</sup> equal contribution; <sup>✉</sup> or <sup>†</sup> corresponding author</small>
+<small class="publication-note"><sup>*</sup> equal contribution; <sup>✉</sup> corresponding author</small>
 <p class="publication-teaser">Stay tuned, more RL for LLMs and Agentic RL works are on the way.</p>
 
 <section class="paper-entry preprints" aria-label="Preprints">
@@ -494,7 +494,7 @@ redirect_from:
 <div class="paper-entry">
     {% include conf-badge.html conference="ICLR" year="2027" %}
     <div class="paper-info">
-        <span class="paper-authors">N. Kiyohara<sup>*</sup>; H. B. H. Zhu<sup>*</sup>; R. E. Hassanin<sup>*</sup>; <strong class="author-me">Z. Sun<sup>†</sup></strong>; W. Chen; S. Bhatt; Y. Li.</span> (2027).
+        <span class="paper-authors">N. Kiyohara<sup>*</sup>; H. B. H. Zhu<sup>*</sup>; R. E. Hassanin<sup>*</sup>; <strong class="author-me">Z. Sun<sup>✉</sup></strong>; W. Chen; S. Bhatt; Y. Li.</span> (2027).
         <em><a class="paper-link" href="https://arxiv.org/abs/2605.24330" target="_blank">Interdomain Attention: Beyond Token-Level Key-Value Memory</a></em>
         In International Conference on Learning Representations (ICLR 2027).
         <span style="margin-left: 8px; font-size: 0.75rem; color: #666;">
@@ -669,9 +669,9 @@ redirect_from:
 
 
 <div class="paper-entry">
-    <div class="conf-badge venue-journal">
-        <div class="conf-name">Neurocomputing</div>
-        <div class="year">2021</div>
+    <div class="journal-cover">
+        <img src="/images/venues/neurocomputing.jpg" alt="Neurocomputing" width="263" height="350">
+        <span class="year">2021</span>
     </div>
     <div class="paper-info">
         <span class="paper-authors">Li, X.<sup>*</sup>; <strong class="author-me">Sun, Z.<sup>*</sup></strong>; Xue, J-H. ; Ma, Z.</span> (2021).
@@ -686,9 +686,9 @@ redirect_from:
 
 
 <div class="paper-entry">
-    <div class="conf-badge venue-journal">
-        <div class="conf-name">IEEE TIP</div>
-        <div class="year">2020</div>
+    <div class="journal-cover">
+        <img src="/images/venues/tip.jpg" alt="IEEE Transactions on Image Processing" width="138" height="192">
+        <span class="year">2020</span>
     </div>
     <div class="paper-info">
         <span class="paper-authors">Li, X.<sup>*</sup>; Wu, J.<sup>*</sup>; <strong class="author-me">Sun, Z.<sup>*</sup></strong>; Ma, Z. ; Cao, J.; Xue, J-H.</span> (2020).

@@ -347,41 +347,6 @@ input:focus-visible {
   border-bottom: 1px solid var(--line);
 }
 
-.conf-badge {
-  align-self: start;
-  display: inline-flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: center;
-  width: fit-content;
-  min-width: 5.9rem;
-  min-height: 2.05rem;
-  margin-top: 0.1rem;
-  padding: 0.35rem 0.55rem;
-  color: var(--blue-dark);
-  background: var(--blue-soft);
-  border: 1px solid #d7e5f1;
-  border-radius: 0.48rem;
-  font-size: 0.65rem;
-  line-height: 1.25;
-  text-align: center;
-}
-
-.conf-name {
-  color: inherit;
-  font-weight: 750;
-}
-
-.conf-badge .year {
-  margin-left: 0.25rem;
-  color: var(--muted);
-  font-size: inherit;
-}
-
-.conf-badge .year::before {
-  content: "· ";
-}
-
 .preprints > img {
   justify-self: center;
   width: 4.75rem;
@@ -426,7 +391,8 @@ input:focus-visible {
   margin: 0;
 }
 
-.conference-logo {
+.conference-logo,
+.journal-cover {
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -444,10 +410,11 @@ input:focus-visible {
   object-fit: contain;
 }
 
-.conf-badge.venue-journal {
-  color: #4d6b54;
-  background: #f0f6f1;
-  border-color: #dce9df;
+.journal-cover img {
+  width: auto;
+  height: 4.9rem;
+  outline: 1px solid #202c4317;
+  outline-offset: -1px;
 }
 
 .paper-info {
@@ -662,16 +629,13 @@ a[title="Visit tracker"] {
     padding: 1.1rem 0;
   }
 
-  .conf-badge {
-    margin: 0;
-  }
-
   .preprints > img {
     justify-self: start;
     width: 4rem;
   }
 
-  .conference-logo {
+  .conference-logo,
+  .journal-cover {
     flex-direction: row;
     gap: 0.65rem;
   }
@@ -681,6 +645,10 @@ a[title="Visit tracker"] {
     max-width: 5.5rem;
     height: 2rem;
     object-position: left;
+  }
+
+  .journal-cover img {
+    height: 3.75rem;
   }
 }
 
