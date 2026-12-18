@@ -157,10 +157,29 @@ input:focus-visible {
 
 .profile-intro {
   max-width: 42rem;
-  margin: 0 0 1.45rem !important;
+  margin: 0 0 0.85rem !important;
   color: #526072 !important;
   font-size: 0.94rem !important;
   line-height: 1.75 !important;
+}
+
+.profile-hero .profile-hiring {
+  max-width: 42rem;
+  margin: 0 0 1.35rem;
+  color: #526072;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  text-wrap: pretty;
+}
+
+.profile-hiring strong,
+.profile-hiring a {
+  color: var(--blue-dark);
+  white-space: nowrap;
+}
+
+.profile-hiring a {
+  text-underline-offset: 0.15em;
 }
 
 .profile-links {
