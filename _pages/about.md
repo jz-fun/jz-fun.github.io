@@ -388,7 +388,6 @@ redirect_from:
         <h1 id="profile-title">Zhuo Sun</h1>
         <p class="profile-role">Tenure-track Assistant Professor<br><span>School of Statistics and Data Science, SUFE</span></p>
         <p class="profile-intro">I develop efficient, reliable, and scalable learning algorithms, with a focus on reinforcement learning, foundation models, probabilistic machine learning, and efficient inference.</p>
-        <p class="profile-hiring"><strong>We’re hiring!</strong> Our group has ample computing resources to support large-scale research. If you’re interested in joining us, please <a href="mailto:zhuosunreid@outlook.com">get in touch</a>.</p>
         <nav class="profile-links" aria-label="Profile links">
             <a href="https://scholar.google.com/citations?hl=zh-CN&amp;user=l-latzQAAAAJ&amp;view_op=list_works" target="_blank" rel="noopener">Google Scholar</a>
             <a href="mailto:zhuosunreid@outlook.com">Email</a>
