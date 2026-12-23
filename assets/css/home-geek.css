@@ -534,12 +534,135 @@ input:focus-visible {
   content: none;
 }
 
-a[title="Visit tracker"] {
+.visitor-map {
+  display: grid;
+  grid-template-columns: minmax(12rem, 1fr) minmax(0, 2fr);
+  align-items: center;
+  gap: clamp(1rem, 4vw, 3rem);
+  margin: 2.5rem 0 0;
+  padding: clamp(1.25rem, 4vw, 2.5rem);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+}
+
+.visitor-map .visitor-map__title {
+  margin: 0 0 1.25rem;
+  padding: 0;
+  border: 0;
+}
+
+.visitor-map__label {
   display: block;
-  max-width: 28rem;
-  margin: 2.5rem auto 0;
-  opacity: 0.18;
-  filter: grayscale(1);
+  margin: 0 0 0.4rem;
+  color: var(--blue);
+  font: 650 0.65rem/1.4 var(--sans);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.visitor-map__counter {
+  display: block;
+  color: var(--blue-dark);
+  font: 600 1.85rem/1.2 var(--sans);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.035em;
+}
+
+.visitor-map__counter:not(:has([data-ltf-hits]))::before {
+  content: "—";
+}
+
+/* Match the embedded counter to the page and keep its attribution visible. */
+.visitor-map__counter [data-ltf-hits] > div {
+  background: transparent !important;
+  padding: 0 !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  color: inherit !important;
+}
+
+.visitor-map__counter [data-count] {
+  font: 600 1.85rem/1.2 var(--sans) !important;
+  letter-spacing: -0.035em !important;
+}
+
+.visitor-map__counter [data-count] + span {
+  display: none;
+}
+
+.visitor-map__counter [data-ltf-hits] > a {
+  text-align: inherit !important;
+}
+
+.visitor-map__note,
+.visitor-map__detail {
+  display: block;
+  color: var(--muted);
+  font: 400 0.73rem/1.5 var(--sans);
+}
+
+.visitor-map__note {
+  margin-top: 1rem;
+}
+
+.visitor-map__detail {
+  color: var(--blue-dark);
+  min-height: 1.5em;
+}
+
+.visitor-map__world {
+  min-width: 0;
+  position: relative;
+}
+
+.visitor-map__world > img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+}
+
+.visitor-map__pin {
+  position: absolute;
+  border-radius: 50%;
+  padding: 0;
+  border: 1.4px solid white;
+  background: #176c88;
+  box-shadow: 0 0 0 3px #207c9f2a;
+  transform: translate(-50%, -50%);
+  height: var(--size);
+  width: var(--size);
+  cursor: pointer;
+}
+
+.visitor-map__pin:hover,
+.visitor-map__pin:focus {
+  background: #be772d;
+  box-shadow: 0 0 0 3px #c07d282e;
+  z-index: 1;
+}
+
+.visitor-map__pin::before {
+  content: "";
+  position: absolute;
+  inset: -5px;
+  border-radius: 50%;
+}
+
+@media (max-width: 700px) {
+  .visitor-map {
+    grid-template-columns: minmax(0, 1fr);
+    text-align: center;
+  }
+
+  .visitor-map__pin {
+    transform: translate(-50%, -50%) scale(0.7);
+  }
+
+  .visitor-map .visitor-map__title {
+    margin-bottom: 0.7rem;
+  }
 }
 
 .page__meta,

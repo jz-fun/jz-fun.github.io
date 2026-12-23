@@ -72,6 +72,7 @@ social:
 
 
 # Analytics
+feedpulse_site_id        : "57aff8dd-ada7-4daf-abe1-580fce6aebf8"
 analytics:
   provider               :  "google-universal" # false (default), "google", "google-universal", "custom"
   google:

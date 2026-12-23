@@ -1,0 +1,19 @@
+{% if site.feedpulse_site_id %}
+<section class="visitor-map" id="visitors" aria-labelledby="visitor-map-title" data-site="{{ site.feedpulse_site_id | escape }}">
+  <div class="visitor-map__summary">
+    <h2 class="visitor-map__title" id="visitor-map-title">Visitor map</h2>
+    <span class="visitor-map__label">Total page views</span>
+    <div class="visitor-map__counter">
+      {% if jekyll.environment == "production" %}
+      <script async src="https://feed-pulse.com/api/embed/hit-counter.js?site_id={{ site.feedpulse_site_id | url_encode }}&amp;theme=ivory&amp;style=flat&amp;base=0&amp;reset_at=0&amp;reset_to=0&amp;digits=1"></script>
+      {% endif %}
+    </div>
+    <small class="visitor-map__note">Locations in the last 24 hours</small>
+    <span class="visitor-map__detail" aria-live="polite"></span>
+  </div>
+  <div class="visitor-map__world" role="group" aria-label="Recent visits by location">
+    <img src="{{ site.baseurl }}/images/visitor-world.svg" width="720" height="294" alt="World map">
+  </div>
+</section>
+<script defer src="{{ site.baseurl }}/assets/js/visitor-map.js"></script>
+{% endif %}
