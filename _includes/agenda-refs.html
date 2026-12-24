@@ -1,0 +1,1 @@
+{% assign refs = include.papers | split: "," %}<span class="agenda-refs">[{% for n in refs %}<a href="#paper-{{ n }}" aria-label="Paper {{ n }}" data-ss-opts='{"excludeWithin":["#research"]}'>{{ n }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}]</span>

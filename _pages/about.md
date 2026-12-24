@@ -391,6 +391,7 @@ redirect_from:
         <nav class="profile-links" aria-label="Profile links">
             <a href="https://scholar.google.com/citations?hl=zh-CN&amp;user=l-latzQAAAAJ&amp;view_op=list_works" target="_blank" rel="noopener">Google Scholar</a>
             <a href="mailto:zhuosunreid@outlook.com">Email</a>
+            <a href="#research" data-ss-opts='{"excludeWithin":[".profile-links"]}'>Research</a>
             <a href="#publications--preprints">Publications</a>
         </nav>
     </div>
@@ -441,7 +442,7 @@ redirect_from:
     </ul>
 </section>
 
-
+{% include research-agenda.html %}
 
 ## Publications & Preprints
 <small class="publication-note"><sup>*</sup> equal contribution; <sup>✉</sup> corresponding author</small>
@@ -451,32 +452,32 @@ redirect_from:
     <img src="/images/venues/arxiv.svg" alt="arXiv">
     <ul class="preprint-list">
         <li class="paper-info">
-            <a class="paper-link" href="https://harrisonzhu508.github.io/assets/pdfs/asd_overleaf.pdf" target="_blank" rel="noopener">ASD: Auditing Source Dependence in LLM Judges for Scientific Benchmarking</a>
+            <div class="paper-heading">{% include paper-number.html n="1" %}<a class="paper-link" href="https://harrisonzhu508.github.io/assets/pdfs/asd_overleaf.pdf" target="_blank" rel="noopener">ASD: Auditing Source Dependence in LLM Judges for Scientific Benchmarking</a></div>
             <span class="paper-authors">Chen, L.; Liu, X.; Guo, S.; <strong class="author-me">Sun, Z.<sup>✉</sup></strong>; Bhatt, S.; Zhu, H. B. H.</span>
             <a class="pdf-link" href="https://harrisonzhu508.github.io/assets/pdfs/asd_overleaf.pdf" target="_blank" rel="noopener">PDF</a>
         </li>
         <li class="paper-info">
-            <a class="paper-link" href="https://arxiv.org/abs/2612.05579" target="_blank">Agentic Hill Climbing: Test-time Policy Optimization for Robot Learning</a>
+            <div class="paper-heading">{% include paper-number.html n="2" %}<a class="paper-link" href="https://arxiv.org/abs/2612.05579" target="_blank">Agentic Hill Climbing: Test-time Policy Optimization for Robot Learning</a></div>
             <span class="paper-authors">Yuan, W.; Wang, H.; Yang, Y.; Tang, X.; <strong class="author-me">Sun, Z.<sup>*</sup><sup>✉</sup></strong>; Cheng, X.</span>
             <a class="pdf-link" href="https://arxiv.org/pdf/2612.05579" target="_blank">PDF</a>
         </li>
         <li class="paper-info">
-            <a class="paper-link" href="https://arxiv.org/abs/2610.08960" target="_blank">Direct Temporal Representation for Offline Visual Control</a>
+            <div class="paper-heading">{% include paper-number.html n="3" %}<a class="paper-link" href="https://arxiv.org/abs/2610.08960" target="_blank">Direct Temporal Representation for Offline Visual Control</a></div>
             <span class="paper-authors">Yuan, C.; Wang, H.; <strong class="author-me">Sun, Z.<sup>✉</sup></strong>; Cheng, X.</span>
             <a class="pdf-link" href="https://arxiv.org/pdf/2610.08960" target="_blank">PDF</a>
         </li>
         <li class="paper-info">
-            <a class="paper-link" href="https://arxiv.org/abs/2610.11226" target="_blank">When Lower Reconstruction Loss Hurts: Distributionally Robust Refinement for Low-Bit LLM Quantization</a>
+            <div class="paper-heading">{% include paper-number.html n="4" %}<a class="paper-link" href="https://arxiv.org/abs/2610.11226" target="_blank">When Lower Reconstruction Loss Hurts: Distributionally Robust Refinement for Low-Bit LLM Quantization</a></div>
             <span class="paper-authors">Zhao, Y.; Cheng, X.; Liu, H.; He, B.; Zhang, X.; Zhu, H. B. H.; Chen, W.; Zeng, L.; <strong class="author-me">Sun, Z.<sup>✉</sup></strong></span>
             <a class="pdf-link" href="https://arxiv.org/pdf/2610.11226" target="_blank">PDF</a>
         </li>
         <li class="paper-info">
-            <a class="paper-link" href="https://arxiv.org/abs/2608.09745" target="_blank">SR-OPSD: Self-Referenced On-Policy Self-Distillation</a>
+            <div class="paper-heading">{% include paper-number.html n="5" %}<a class="paper-link" href="https://arxiv.org/abs/2608.09745" target="_blank">SR-OPSD: Self-Referenced On-Policy Self-Distillation</a></div>
             <span class="paper-authors"><strong class="author-me">Sun, Z.</strong>; Li, E.; Zhao, Y.; Cheng, X.; Yuan, W.; Li, K.; Liu, C.; Liu, H.; Zhu, H. B. H.; Zeng, L.</span>
             <a class="pdf-link" href="https://arxiv.org/pdf/2608.09745" target="_blank">PDF</a>
         </li>
         <li class="paper-info">
-            <a class="paper-link" href="https://arxiv.org/abs/2605.05693" target="_blank">Saliency-Aware Regularized Quantization Calibration for Large Language Models</a>
+            <div class="paper-heading">{% include paper-number.html n="6" %}<a class="paper-link" href="https://arxiv.org/abs/2605.05693" target="_blank">Saliency-Aware Regularized Quantization Calibration for Large Language Models</a></div>
             <span class="paper-authors">Zhao, Y.<sup>*</sup>; Cheng, X.<sup>*</sup>; Liu, H.<sup>*</sup>; He, B.; Zhang, Xin.; Zhu, H.; Chen, W.; Zeng, L.; <strong class="author-me">Sun, Z.<sup>✉</sup></strong></span>
             <a class="pdf-link" href="https://arxiv.org/pdf/2605.05693" target="_blank">PDF</a>
         </li>
@@ -487,7 +488,7 @@ redirect_from:
     {% include conf-badge.html conference="ICLR" year="2027" %}
     <div class="paper-info">
         <span class="paper-authors">Cheng, X.<sup>*</sup>; Yuan, W.<sup>*</sup>; Mu, Z.; Zhang, Y.; Yang, Y.; Wang, H.; Liu, C.<sup>✉</sup>; <strong class="author-me">Sun, Z.<sup>✉</sup></strong></span> (2027).
-        <em><a class="paper-link" href="https://arxiv.org/abs/2605.26282" target="_blank">Scaling World-Model Reinforcement Learning Through Diffusion Policy Optimization</a></em>
+        <em>{% include paper-number.html n="7" %}<a class="paper-link" href="https://arxiv.org/abs/2605.26282" target="_blank">Scaling World-Model Reinforcement Learning Through Diffusion Policy Optimization</a></em>
         In International Conference on Learning Representations (ICLR 2027).
         <span style="margin-left: 8px; font-size: 0.75rem; color: #666;">
             <a class="pdf-link" href="https://arxiv.org/pdf/2605.26282" target="_blank">arXiv</a>
@@ -500,7 +501,7 @@ redirect_from:
     {% include conf-badge.html conference="ICLR" year="2027" %}
     <div class="paper-info">
         <span class="paper-authors">N. Kiyohara<sup>*</sup>; H. B. H. Zhu<sup>*</sup>; R. E. Hassanin<sup>*</sup>; <strong class="author-me">Z. Sun<sup>✉</sup></strong>; W. Chen; S. Bhatt; Y. Li.</span> (2027).
-        <em><a class="paper-link" href="https://arxiv.org/abs/2605.24330" target="_blank">Interdomain Attention: Beyond Token-Level Key-Value Memory</a></em>
+        <em>{% include paper-number.html n="8" %}<a class="paper-link" href="https://arxiv.org/abs/2605.24330" target="_blank">Interdomain Attention: Beyond Token-Level Key-Value Memory</a></em>
         In International Conference on Learning Representations (ICLR 2027).
         <span style="margin-left: 8px; font-size: 0.75rem; color: #666;">
             <a class="pdf-link" href="https://arxiv.org/pdf/2605.24330" target="_blank">arXiv</a>
@@ -516,7 +517,7 @@ redirect_from:
     {% include conf-badge.html conference="NeurIPS" year="2026" %}
     <div class="paper-info">
         <span class="paper-authors">Cheng, X<sup>*</sup>; Wang, H.<sup>*</sup>; Yuan, W.; Wang, Z.; Chen, Z.; Zeng, L.; <strong class="author-me">Sun, Z.<sup>✉</sup></strong></span> (2026).
-        <em><a class="paper-link" href="https://arxiv.org/abs/2604.17919" target="_blank">Fisher Decorator: Refining Flow Policy via A Local Transport Map</a></em>
+        <em>{% include paper-number.html n="9" %}<a class="paper-link" href="https://arxiv.org/abs/2604.17919" target="_blank">Fisher Decorator: Refining Flow Policy via A Local Transport Map</a></em>
         In The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS), 2026.
         <span style="margin-left: 8px; font-size: 0.75rem; color: #666;">
             <a class="pdf-link" href="https://arxiv.org/pdf/2604.17919" target="_blank">arXiv</a>
@@ -530,7 +531,7 @@ redirect_from:
     {% include conf-badge.html conference="NeurIPS" year="2026" %}
     <div class="paper-info">
         <span class="paper-authors">Yang, Y.; Cheng, X.; He, Y.; Li, K.; Yuan W.; <strong class="author-me">Sun, Z.<sup>✉</sup></strong></span> (2026).
-        <em><a class="paper-link" href="https://arxiv.org/abs/2602.02045" target="_blank">Outlier-Robust Diffusion Posterior Sampling for Bayesian Inverse Problems</a></em>
+        <em>{% include paper-number.html n="10" %}<a class="paper-link" href="https://arxiv.org/abs/2602.02045" target="_blank">Outlier-Robust Diffusion Posterior Sampling for Bayesian Inverse Problems</a></em>
         In The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS), 2026.
         <span style="margin-left: 8px; font-size: 0.75rem; color: #666;">
             <a class="pdf-link" href="https://arxiv.org/pdf/2602.02045" target="_blank">arXiv</a>
@@ -544,10 +545,10 @@ redirect_from:
     {% include conf-badge.html conference="NeurIPS" year="2026" %}
     <div class="paper-info">
         <span class="paper-authors">Guo, S.<sup>*</sup>; Cheng, X.<sup>*</sup>; <strong class="author-me">Sun, Z.<sup>*</sup><sup>✉</sup></strong></span> (2026).
-        <em><a class="paper-link" href="" target="_blank">Random-Projection Tree Stein Variational Gradient Descent</a></em>
+        <em>{% include paper-number.html n="11" %}<a class="paper-link" href="https://neurips.cc/virtual/2026/poster/150026" target="_blank">Random-Projection Tree Stein Variational Gradient Descent</a></em>
         In The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS), 2026.
         <span style="margin-left: 8px; font-size: 0.75rem; color: #666;">
-            <a class="pdf-link" href="" target="_blank">arXiv</a>
+            <a class="pdf-link" href="https://neurips.cc/virtual/2026/poster/150026" target="_blank" rel="noopener">NeurIPS</a>
             <!-- [<a href="https://github.com/username/project" target="_blank">Code</a> -->
         </span>
     </div>
@@ -562,7 +563,7 @@ redirect_from:
     {% include conf-badge.html conference="ICML" year="2026" %}
     <div class="paper-info">
         <span class="paper-authors">Cheng, X.<sup>*</sup>; Yuan, W.<sup>*</sup>; Li, B.; Xu, Y.; Yang, Y.; Liang, H.; Peng, B.; Loftin, R.; <strong class="author-me">Sun, Z.</strong>; Hu, Y.</span> (2026).
-        <em><a class="paper-link" href="https://icml.cc/virtual/2026/poster/61858" target="_blank">How Does the Lagrangian Guide Safe Reinforcement Learning through Diffusion Models?</a></em>
+        <em>{% include paper-number.html n="12" %}<a class="paper-link" href="https://icml.cc/virtual/2026/poster/61858" target="_blank">How Does the Lagrangian Guide Safe Reinforcement Learning through Diffusion Models?</a></em>
         In Proceedings of the 43rd International Conference on Machine Learning (ICML 2026).
         <span style="margin-left: 8px; font-size: 0.75rem; color: #666;">
             <a class="pdf-link" href="https://www.arxiv.org/pdf/2602.02924" target="_blank">arXiv</a>
@@ -575,7 +576,7 @@ redirect_from:
     {% include conf-badge.html conference="ICLR" year="2026" %}
     <div class="paper-info">
         <span class="paper-authors">Li, K.; Yang, Y.; Chen, X.; He, Y.; <strong class="author-me">Sun, Z.<sup>✉</sup></strong></span> (2026).
-        <em><a class="paper-link" href="https://openreview.net/forum?id=Ahdsg2nkNH" target="_blank">Multilevel Control Functional.</a></em>
+        <em>{% include paper-number.html n="13" %}<a class="paper-link" href="https://openreview.net/forum?id=Ahdsg2nkNH" target="_blank">Multilevel Control Functional.</a></em>
         In International Conference on Learning Representations (ICLR 2026).
         <span style="margin-left: 8px; font-size: 0.75rem; color: #666;">
             <a class="pdf-link" href="https://arxiv.org/abs/2305.12996" target="_blank">arXiv</a>
@@ -590,7 +591,7 @@ redirect_from:
     {% include conf-badge.html conference="ICLR" year="2026" %}
     <div class="paper-info">
         <span class="paper-authors">Cheng, X.; Yuan, W.; Yang, Y.; Zhang, Y.; Cheng, S.; He, Y.; <strong class="author-me">Sun, Z.<sup>✉</sup></strong></span> (2026).
-        <em><a class="paper-link" href="https://openreview.net/forum?id=Szh0ELyQxL" target="_blank">Information Shapes Koopman Representation.</a></em>
+        <em>{% include paper-number.html n="14" %}<a class="paper-link" href="https://openreview.net/forum?id=Szh0ELyQxL" target="_blank">Information Shapes Koopman Representation.</a></em>
         In International Conference on Learning Representations (ICLR 2026).
         <span style="margin-left: 8px; font-size: 0.75rem; color: #666;">
             <a class="pdf-link" href="https://arxiv.org/abs/2510.13025" target="_blank">arXiv</a>
@@ -606,7 +607,7 @@ redirect_from:
     {% include conf-badge.html conference="ICLR" year="2026" %}
     <div class="paper-info">
         <span class="paper-authors">Cheng, X.; Yang, Y.; Jiang, W.; Yuan, C.; <strong class="author-me">Sun, Z.</strong>; Hu, Y.</span> (2026).
-        <em><a class="paper-link" href="https://openreview.net/forum?id=SZzpGvBRv5" target="_blank">From Embedding to Control: Representations for Stochastic Multi-Object Systems.</a></em>
+        <em>{% include paper-number.html n="15" %}<a class="paper-link" href="https://openreview.net/forum?id=SZzpGvBRv5" target="_blank">From Embedding to Control: Representations for Stochastic Multi-Object Systems.</a></em>
         In International Conference on Learning Representations (ICLR 2026).
         <span style="margin-left: 8px; font-size: 0.75rem; color: #666;">
             <a class="pdf-link" href="https://arxiv.org/abs/2510.26344" target="_blank">arXiv</a>
@@ -622,7 +623,7 @@ redirect_from:
     {% include conf-badge.html conference="UAI" year="2023" %}
     <div class="paper-info">
         <span class="paper-authors"><strong class="author-me">Sun, Z.</strong>; Oates, C. J; Briol, F-X.</span> (2023).
-        <em><a class="paper-link" href="https://proceedings.mlr.press/v216/sun23a.html" target="_blank">Meta-learning Control Variates: Variance Reduction with Limited Data.</a></em>
+        <em>{% include paper-number.html n="16" %}<a class="paper-link" href="https://proceedings.mlr.press/v216/sun23a.html" target="_blank">Meta-learning Control Variates: Variance Reduction with Limited Data.</a></em>
         In Proceedings of the 39th Conference on Uncertainty in Artificial Intelligence (UAI 2023).
         <span style="margin-left: 8px; font-size: 0.75rem; color: #666;">
             <!-- <a class="pdf-link" href="https://arxiv.org/abs/2303.04756" target="_blank">arXiv</a> -->
@@ -637,7 +638,7 @@ redirect_from:
     {% include conf-badge.html conference="ICML" year="2023" workshop=true %}
     <div class="paper-info">
         <span class="paper-authors">Li, K.<sup>*</sup>; <strong class="author-me">Sun, Z.<sup>*</sup><sup>✉</sup></strong></span> (2023).
-        <em><a class="paper-link" href="https://openreview.net/forum?id=8buHq9xP6F" target="_blank">Multilevel Control Functional (Short Version).</a></em>
+        <em>{% include paper-number.html n="17" %}<a class="paper-link" href="https://openreview.net/forum?id=8buHq9xP6F" target="_blank">Multilevel Control Functional (Short Version).</a></em>
         In ICML 2023 SPIGM.
     </div>
 </div>
@@ -648,7 +649,7 @@ redirect_from:
     {% include conf-badge.html conference="ICML" year="2023" %}
     <div class="paper-info">
         <span class="paper-authors"><strong class="author-me">Sun, Z.</strong>; Barp, A.; Briol, F.-X.</span> (2023).
-        <em><a class="paper-link" href="https://proceedings.mlr.press/v202/sun23a.html" target="_blank">Vector-valued Control Variates.</a></em>
+        <em>{% include paper-number.html n="18" %}<a class="paper-link" href="https://proceedings.mlr.press/v202/sun23a.html" target="_blank">Vector-valued Control Variates.</a></em>
         In Proceedings of the 40th International Conference on Machine Learning (ICML 2023).
         <span style="margin-left: 8px; font-size: 0.75rem; color: #666;">
             <a class="award-link" href="" target="_blank">ASA SBSS Best Student Paper (2022)</a>
@@ -664,7 +665,7 @@ redirect_from:
     {% include conf-badge.html conference="AISTATS" year="2021" %}
     <div class="paper-info">
         <span class="paper-authors"><strong class="author-me">Sun, Z.</strong>; Wu, J.; Li, X.; Yang, W.; Xue, J-H.</span> (2021).
-        <em><a class="paper-link" href="https://proceedings.mlr.press/v130/sun21a.html" target="_blank">Amortized Bayesian Prototype Meta-learning: A new probabilistic meta-learning approach to few-shot image classification.</a></em>
+        <em>{% include paper-number.html n="19" %}<a class="paper-link" href="https://proceedings.mlr.press/v130/sun21a.html" target="_blank">Amortized Bayesian Prototype Meta-learning: A new probabilistic meta-learning approach to few-shot image classification.</a></em>
         In Proceedings of the 24th International Conference on Artificial Intelligence and Statistics (AISTATS 2021).
         <span style="margin-left: 8px; font-size: 0.75rem; color: #666;">
         </span>
@@ -680,7 +681,7 @@ redirect_from:
     </div>
     <div class="paper-info">
         <span class="paper-authors">Li, X.<sup>*</sup>; <strong class="author-me">Sun, Z.<sup>*</sup></strong>; Xue, J-H. ; Ma, Z.</span> (2021).
-        <em><a class="paper-link" href="https://doi.org/10.1016/j.neucom.2020.05.114" target="_blank">A Concise Review of Recent Few-shot Meta-learning Methods.</a></em>
+        <em>{% include paper-number.html n="20" %}<a class="paper-link" href="https://doi.org/10.1016/j.neucom.2020.05.114" target="_blank">A Concise Review of Recent Few-shot Meta-learning Methods.</a></em>
         Neurocomputing.
         <span style="margin-left: 8px; font-size: 0.75rem; color: #666;">
             <a class="pdf-link" href="https://arxiv.org/abs/2005.10953" target="_blank">arXiv</a>
@@ -697,7 +698,7 @@ redirect_from:
     </div>
     <div class="paper-info">
         <span class="paper-authors">Li, X.<sup>*</sup>; Wu, J.<sup>*</sup>; <strong class="author-me">Sun, Z.<sup>*</sup></strong>; Ma, Z. ; Cao, J.; Xue, J-H.</span> (2020).
-        <em><a class="paper-link" href="https://doi.org/10.1109/TIP.2020.3043128" target="_blank">Bi-Similarity Network for Fine-grained Few-shot Image Classification.</a></em>
+        <em>{% include paper-number.html n="21" %}<a class="paper-link" href="https://doi.org/10.1109/TIP.2020.3043128" target="_blank">Bi-Similarity Network for Fine-grained Few-shot Image Classification.</a></em>
         IEEE Transactions on Image Processing.
         <span style="margin-left: 8px; font-size: 0.75rem; color: #666;">
             <a class="pdf-link" href="https://arxiv.org/abs/2011.14311" target="_blank">arXiv</a>

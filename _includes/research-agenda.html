@@ -1,0 +1,70 @@
+<section id="research" class="agenda" aria-labelledby="research-heading">
+  <h2 id="research-heading">
+    Research Areas
+    <img src="{{ site.baseurl }}/images/agenda/wave.svg" width="512" height="180" alt="">
+  </h2>
+  <div class="agenda-grid">
+    <div class="agenda-topic" id="foundation-models">
+      <img src="{{ site.baseurl }}/images/agenda/memory.svg" width="226" height="214" alt="">
+      <div>
+        <h3>Large Language Models <span class="model-slash">/</span> <span class="model-family">Foundation Models</span></h3>
+        <div>Attention and memory {% include agenda-refs.html papers="8" %}</div>
+        <div>On-policy self-distillation {% include agenda-refs.html papers="5" %}</div>
+        <div>Low-bit quantization {% include agenda-refs.html papers="4,6" %}</div>
+      </div>
+    </div>
+    <div class="agenda-topic" id="reinforcement-learning">
+      <img src="{{ site.baseurl }}/images/agenda/arm.svg" width="472" height="258" alt="">
+      <div>
+        <h3>Reinforcement Learning</h3>
+        <div>State representations {% include agenda-refs.html papers="3,14,15" %}</div>
+        <div>World models and diffusion policies {% include agenda-refs.html papers="7" %}</div>
+        <div>Policy optimization and safety {% include agenda-refs.html papers="2,9,12" %}</div>
+      </div>
+    </div>
+    <div class="agenda-topic" id="robustness-generalization">
+      <img src="{{ site.baseurl }}/images/agenda/robustness.svg" width="226" height="142" alt="">
+      <div>
+        <h3>Robustness &amp; <span>Generalization</span></h3>
+        <div>Source dependence in LLM judges {% include agenda-refs.html papers="1" %}</div>
+        <div>Outlier-robust inference {% include agenda-refs.html papers="10" %}</div>
+        <div>Few-shot learning {% include agenda-refs.html papers="19,20,21" %}</div>
+      </div>
+    </div>
+    <div class="agenda-topic" id="monte-carlo">
+      <img src="{{ site.baseurl }}/images/agenda/transfer.svg" width="226" height="158" alt="">
+      <div>
+        <h3>Monte Carlo &amp; Variational Inference</h3>
+        <div>Scalable Stein inference {% include agenda-refs.html papers="11" %}</div>
+        <div>Multilevel variance reduction {% include agenda-refs.html papers="13,17" %}</div>
+        <div>Control variates {% include agenda-refs.html papers="16,18" %}</div>
+      </div>
+    </div>
+  </div>
+  <nav class="agenda-connections" aria-label="Connections between research areas">
+    <a href="#foundation-models" data-ss-opts='{"excludeWithin":["#research"]}' title="Large Language Models / Foundation Models">
+      <i aria-hidden="true"></i><span>Learn representations</span><span class="brief">Represent</span>
+    </a>
+    <a href="#monte-carlo" data-ss-opts='{"excludeWithin":["#research"]}' title="Monte Carlo &amp; Variational Inference">
+      <i aria-hidden="true"></i><span>Quantify uncertainty</span><span class="brief">Infer</span>
+    </a>
+    <a href="#reinforcement-learning" data-ss-opts='{"excludeWithin":["#research"]}' title="Reinforcement Learning">
+      <i aria-hidden="true"></i><span>Optimize policies</span><span class="brief">Act</span>
+    </a>
+    <a href="#robustness-generalization" data-ss-opts='{"excludeWithin":["#research"]}' title="Robustness &amp; Generalization">
+      <i aria-hidden="true"></i><span>Generalize to new settings</span><span class="brief">Generalize</span>
+    </a>
+  </nav>
+</section>
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    document.querySelectorAll('#research .agenda-refs a').forEach(function (link) {
+      const number = document.getElementById(link.hash.slice(1));
+      const paper = number && number.parentElement.querySelector('.paper-link');
+      if (paper) {
+        link.title = paper.textContent.trim();
+        link.setAttribute('aria-label', 'Paper ' + link.textContent + ', ' + link.title);
+      }
+    });
+  });
+</script>
