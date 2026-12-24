@@ -277,23 +277,6 @@ input:focus-visible {
   line-height: 1.8 !important;
 }
 
-.research-interests {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  margin-top: 1rem;
-}
-
-.research-interests span {
-  padding: 0.34rem 0.68rem;
-  color: #4e6074;
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: 0.45rem;
-  font-size: 0.68rem;
-  font-weight: 600;
-}
-
 .news-section {
   margin: 0 0 2.4rem;
 }

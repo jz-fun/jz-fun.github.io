@@ -419,14 +419,7 @@ redirect_from:
 <section class="about-section" id="about">
     <h2>About</h2>
     <p>I previously led post-training and quantization at a Huawei research lab. I received my Ph.D. from University College London and my M.Sc. from the University of Oxford.</p>
-    <div class="research-interests" aria-label="Research interests">
-        <span>Reinforcement Learning</span>
-        <span>Foundation Models</span>
-        <span>Probabilistic ML</span>
-        <span>Efficient Inference</span>
-    </div>
 </section>
-
 
 <section class="news-section" id="news">
     <h2>News</h2>
