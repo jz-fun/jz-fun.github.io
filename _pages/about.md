@@ -445,9 +445,9 @@ redirect_from:
     <img src="/images/venues/arxiv.svg" alt="arXiv">
     <ul class="preprint-list">
         <li class="paper-info">
-            <div class="paper-heading">{% include paper-number.html n="1" %}<a class="paper-link" href="https://harrisonzhu508.github.io/assets/pdfs/asd_overleaf.pdf" target="_blank" rel="noopener">ASD: Auditing Source Dependence in LLM Judges for Scientific Benchmarking</a></div>
+            <div class="paper-heading">{% include paper-number.html n="1" %}<a class="paper-link" href="https://arxiv.org/abs/2612.41116" target="_blank" rel="noopener">ASD: Auditing Source Dependence in LLM Judges for Scientific Benchmarking</a></div>
             <span class="paper-authors">Chen, L.; Liu, X.; Guo, S.; <strong class="author-me">Sun, Z.<sup>✉</sup></strong>; Bhatt, S.; Zhu, H. B. H.</span>
-            <a class="pdf-link" href="https://harrisonzhu508.github.io/assets/pdfs/asd_overleaf.pdf" target="_blank" rel="noopener">PDF</a>
+            <a class="pdf-link" href="https://arxiv.org/pdf/2612.41116" target="_blank" rel="noopener">PDF</a>
         </li>
         <li class="paper-info">
             <div class="paper-heading">{% include paper-number.html n="2" %}<a class="paper-link" href="https://arxiv.org/abs/2612.05579" target="_blank">Agentic Hill Climbing: Test-time Policy Optimization for Robot Learning</a></div>
